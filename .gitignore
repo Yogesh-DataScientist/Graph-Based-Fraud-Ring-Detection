@@ -1,0 +1,10 @@
+# Exclude the large transaction dataset (475MB) as it exceeds GitHub limits and isn't needed at app runtime
+HI-Small_Trans.csv
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Catboost temporary files
+catboost_info/tmp/
+catboost_info/*.tmp
